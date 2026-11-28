@@ -1,37 +1,11 @@
 {
-  "updatedAt": "2026-11-28T15:03:30.076Z",
+  "updatedAt": "2026-11-28T17:10:49.228Z",
   "hours": 24,
   "group": {
     "name": "Investidores Pokémon Manaus - Cartas de Alto Valor apenas",
-    "pic": "https://pps.whatsapp.net/v/t61.24694-24/648301338_869554005982878_8789216202427825183_n.jpg?ccb=11-4&oh=01_Q5Aa6AFBieURDXkmUgVNowUw90jXYAPC5284W8IDkdkq0b0I6A&oe=6B17E6DA&_nc_sid=5e03e0&_nc_cat=105"
+    "pic": "img/group.jpg"
   },
   "vendas": [
-    {
-      "seller": {
-        "name": "Thiago",
-        "phone": "559291642421"
-      },
-      "items": [
-        {
-          "type": "image",
-          "text": "Vai chegar esses dois produtos pra mim até essa próxima terça. Alguém gostaria de reservar?\nTerastal Festival Ex - 770\nGlory of Team Rocket - 1450",
-          "time": "2026-11-27T14:58:11.000Z",
-          "media": "img/0-0.jpg"
-        },
-        {
-          "type": "image",
-          "text": "",
-          "time": "2026-11-27T14:58:12.000Z",
-          "media": "img/0-1.jpg"
-        },
-        {
-          "type": "text",
-          "text": "Uma unidade de cada",
-          "time": "2026-11-27T14:58:21.000Z",
-          "media": null
-        }
-      ]
-    },
     {
       "seller": {
         "name": "Regis Davi",
@@ -42,7 +16,7 @@
           "type": "image",
           "text": "",
           "time": "2026-11-27T19:39:32.000Z",
-          "media": "img/1-0.jpg"
+          "media": "img/0-0.jpg"
         },
         {
           "type": "text",
@@ -62,7 +36,7 @@
           "type": "image",
           "text": "Valor da case lacrada de fábrica 1200 (  2 ETBs  30 anos ) saindo 600 cada.     💸🙂‍↕💸",
           "time": "2026-11-27T22:51:02.000Z",
-          "media": "img/2-0.jpg"
+          "media": "img/1-0.jpg"
         }
       ]
     },
@@ -76,7 +50,7 @@
           "type": "image",
           "text": "Passando ✅\nTodas 10% abaixo da liga",
           "time": "2026-11-28T00:48:17.000Z",
-          "media": "img/3-0.jpg"
+          "media": "img/2-0.jpg"
         }
       ]
     }
