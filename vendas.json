@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T15:49:06.547Z",
+  "updatedAt": "2026-11-29T19:14:06.918Z",
   "hours": 24,
   "group": {
     "name": "Investidores Pokémon Manaus - Cartas de Alto Valor apenas",
@@ -43,6 +43,20 @@
           "text": "",
           "time": "2026-11-29T15:44:18.000Z",
           "media": "img/1-2.jpg"
+        }
+      ]
+    },
+    {
+      "seller": {
+        "name": "Jeferson Souza TCG",
+        "phone": "559291020193"
+      },
+      "items": [
+        {
+          "type": "image",
+          "text": "Set iniciais CLASSIC - R$ 600,00",
+          "time": "2026-11-29T19:12:02.000Z",
+          "media": "img/2-0.jpg"
         }
       ]
     }
