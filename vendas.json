@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T19:19:08.919Z",
+  "updatedAt": "2026-11-30T19:24:08.855Z",
   "hours": 24,
   "group": {
     "name": "Investidores Pokémon Manaus - Cartas de Alto Valor apenas",
@@ -112,6 +112,20 @@
           "type": "text",
           "text": "1,5k",
           "time": "2026-11-30T19:15:54.000Z",
+          "media": null
+        }
+      ]
+    },
+    {
+      "seller": {
+        "name": "Sérgio Ortega",
+        "phone": "559281886034"
+      },
+      "items": [
+        {
+          "type": "text",
+          "text": "-  R$ 1.000",
+          "time": "2026-11-30T19:19:47.000Z",
           "media": null
         }
       ]
