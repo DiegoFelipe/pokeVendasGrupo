@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T17:39:08.506Z",
+  "updatedAt": "2026-11-30T18:34:08.756Z",
   "hours": 24,
   "group": {
     "name": "Investidores Pokémon Manaus - Cartas de Alto Valor apenas",
@@ -105,6 +105,20 @@
           "text": "Melhorando",
           "time": "2026-11-30T17:37:26.000Z",
           "media": null
+        }
+      ]
+    },
+    {
+      "seller": {
+        "name": "Josivan Ruas",
+        "phone": "559292334225"
+      },
+      "items": [
+        {
+          "type": "image",
+          "text": "Última unidade disponível 🇧🇷 R$600",
+          "time": "2026-11-30T18:31:21.000Z",
+          "media": "img/6-0.jpg"
         }
       ]
     }
