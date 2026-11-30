@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T19:24:08.855Z",
+  "updatedAt": "2026-11-30T20:19:08.804Z",
   "hours": 24,
   "group": {
     "name": "Investidores Pokémon Manaus - Cartas de Alto Valor apenas",
@@ -127,6 +127,20 @@
           "text": "-  R$ 1.000",
           "time": "2026-11-30T19:19:47.000Z",
           "media": null
+        }
+      ]
+    },
+    {
+      "seller": {
+        "name": "Alvino Neto TCG",
+        "phone": "559281522993"
+      },
+      "items": [
+        {
+          "type": "image",
+          "text": "Tirei mais um galera! Tô passando 800,00",
+          "time": "2026-11-30T20:18:22.000Z",
+          "media": "img/8-0.jpg"
         }
       ]
     }
