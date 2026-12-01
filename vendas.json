@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T00:44:09.024Z",
+  "updatedAt": "2026-12-01T00:49:08.671Z",
   "hours": 24,
   "group": {
     "name": "Investidores Pokémon Manaus - Cartas de Alto Valor apenas",
@@ -171,6 +171,20 @@
           "text": "550",
           "time": "2026-12-01T00:40:10.000Z",
           "media": "img/8-5.jpg"
+        }
+      ]
+    },
+    {
+      "seller": {
+        "name": "Edmilson Lima Tcg",
+        "phone": "559291207113"
+      },
+      "items": [
+        {
+          "type": "image",
+          "text": "Valor da case lacrada de fábrica 1200 (  2 ETBs  30 anos ) saindo 600 cada.     💸🙂‍↕💸",
+          "time": "2026-12-01T00:44:22.000Z",
+          "media": "img/9-0.jpg"
         }
       ]
     }
