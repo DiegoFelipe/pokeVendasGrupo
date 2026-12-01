@@ -1,37 +1,11 @@
 {
-  "updatedAt": "2026-12-01T16:49:33.482Z",
+  "updatedAt": "2026-12-01T17:39:24.423Z",
   "hours": 24,
   "group": {
     "name": "Investidores Pokémon Manaus - Cartas de Alto Valor apenas",
     "pic": "img/group.jpg"
   },
   "vendas": [
-    {
-      "seller": {
-        "name": "Joao",
-        "phone": "559285041313"
-      },
-      "items": [
-        {
-          "type": "image",
-          "text": "",
-          "time": "2026-11-30T17:37:24.000Z",
-          "media": "img/0-0.jpg"
-        },
-        {
-          "type": "image",
-          "text": "",
-          "time": "2026-11-30T17:37:25.000Z",
-          "media": "img/0-1.jpg"
-        },
-        {
-          "type": "text",
-          "text": "Melhorando",
-          "time": "2026-11-30T17:37:26.000Z",
-          "media": null
-        }
-      ]
-    },
     {
       "seller": {
         "name": "Josivan Ruas",
@@ -42,7 +16,7 @@
           "type": "image",
           "text": "Última unidade disponível 🇧🇷 R$600",
           "time": "2026-11-30T18:31:21.000Z",
-          "media": "img/1-0.jpg"
+          "media": "img/0-0.jpg"
         }
       ]
     },
@@ -56,7 +30,7 @@
           "type": "image",
           "text": "VALORES MDL - Valores negociaveis \n\nVenusaur 151 🇺🇸 - R$ 800,00\nTangela (178/165) 🇺🇲 - R$ 150,00\nOmanyte (180/165) 🇺🇲 - R$ 149,00\nMagmortar (GG03/GG70) - R$ 55,00\nPidgeotto (208/197) - R$ 88,00\nElectivire (GG08/GG70) - R$ 79,00\nCaterpie (172/165) 🇺🇲 - R$ 275,00\nVitalidade da Misty (111/084) - R$ 75,00\nMeowth (106/094) - R$ 85,00\nProfessora Juniper (116/116) SP* 🇺🇲 - R$ 570,00\nKoffing (SV076/SV122) _ R$ 120,00\nKissera (269/193) SP - R$ 359,00\nMega Charizard X ex (109/094) - R$ 128,00\nAmarílis (170/131) - R$ 82,00\nBellibolt ex da Kissera (279/217) - R$ 208,00\nMega Dragonite ex (271/217) - R$ 105,00\nSurfista (293/217) 🇺🇲 - R$ 150,00\nMimikyu da Equipe Rocket (238/217) us - R$ 74,00\n\n*Celebrações 30*\n\nMaushold (146/128) - R$ 25,00\nDarkrai & Cresselia LENDA (099/30) - R$ 94,00\nMetagross (011/30) - R$ 30,00\n\n*Celebrações 25*\n\nGardevoir ex (14/25) Celebrações 25 - R$ 115,00\nZapdos da Equipe Rocket (07/25) Celebrações 25 - R$ 75,00",
           "time": "2026-11-30T19:01:55.000Z",
-          "media": "img/2-0.jpg"
+          "media": "img/1-0.jpg"
         }
       ]
     },
@@ -98,7 +72,7 @@
           "type": "image",
           "text": "Tirei mais um galera! Tô passando 800,00",
           "time": "2026-11-30T20:18:22.000Z",
-          "media": "img/5-0.jpg"
+          "media": "img/4-0.jpg"
         }
       ]
     },
@@ -112,7 +86,7 @@
           "type": "image",
           "text": "",
           "time": "2026-12-01T00:16:29.000Z",
-          "media": "img/6-0.jpg"
+          "media": "img/5-0.jpg"
         }
       ]
     },
@@ -126,37 +100,37 @@
           "type": "image",
           "text": "500",
           "time": "2026-12-01T00:40:08.000Z",
-          "media": "img/7-0.jpg"
+          "media": "img/6-0.jpg"
         },
         {
           "type": "image",
           "text": "500",
           "time": "2026-12-01T00:40:09.000Z",
-          "media": "img/7-1.jpg"
+          "media": "img/6-1.jpg"
         },
         {
           "type": "image",
           "text": "700",
           "time": "2026-12-01T00:40:09.000Z",
-          "media": "img/7-2.jpg"
+          "media": "img/6-2.jpg"
         },
         {
           "type": "image",
           "text": "550",
           "time": "2026-12-01T00:40:09.000Z",
-          "media": "img/7-3.jpg"
+          "media": "img/6-3.jpg"
         },
         {
           "type": "image",
           "text": "700",
           "time": "2026-12-01T00:40:10.000Z",
-          "media": "img/7-4.jpg"
+          "media": "img/6-4.jpg"
         },
         {
           "type": "image",
           "text": "550",
           "time": "2026-12-01T00:40:10.000Z",
-          "media": "img/7-5.jpg"
+          "media": "img/6-5.jpg"
         }
       ]
     },
@@ -170,7 +144,7 @@
           "type": "image",
           "text": "Valor da case lacrada de fábrica 1200 (  2 ETBs  30 anos ) saindo 600 cada.     💸🙂‍↕💸",
           "time": "2026-12-01T00:44:22.000Z",
-          "media": "img/8-0.jpg"
+          "media": "img/7-0.jpg"
         }
       ]
     }
