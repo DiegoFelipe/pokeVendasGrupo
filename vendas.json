@@ -1,25 +1,11 @@
 {
-  "updatedAt": "2026-12-01T19:19:23.689Z",
+  "updatedAt": "2026-12-01T19:24:23.732Z",
   "hours": 24,
   "group": {
     "name": "Investidores Pokémon Manaus - Cartas de Alto Valor apenas",
     "pic": "img/group.jpg"
   },
   "vendas": [
-    {
-      "seller": {
-        "name": "Sérgio Ortega",
-        "phone": "559281886034"
-      },
-      "items": [
-        {
-          "type": "text",
-          "text": "-  R$ 1.000",
-          "time": "2026-11-30T19:19:47.000Z",
-          "media": null
-        }
-      ]
-    },
     {
       "seller": {
         "name": "Alvino Neto TCG",
@@ -30,7 +16,7 @@
           "type": "image",
           "text": "Tirei mais um galera! Tô passando 800,00",
           "time": "2026-11-30T20:18:22.000Z",
-          "media": "img/1-0.jpg"
+          "media": "img/0-0.jpg"
         }
       ]
     },
@@ -44,7 +30,7 @@
           "type": "image",
           "text": "",
           "time": "2026-12-01T00:16:29.000Z",
-          "media": "img/2-0.jpg"
+          "media": "img/1-0.jpg"
         }
       ]
     },
@@ -58,37 +44,37 @@
           "type": "image",
           "text": "500",
           "time": "2026-12-01T00:40:08.000Z",
-          "media": "img/3-0.jpg"
+          "media": "img/2-0.jpg"
         },
         {
           "type": "image",
           "text": "500",
           "time": "2026-12-01T00:40:09.000Z",
-          "media": "img/3-1.jpg"
+          "media": "img/2-1.jpg"
         },
         {
           "type": "image",
           "text": "700",
           "time": "2026-12-01T00:40:09.000Z",
-          "media": "img/3-2.jpg"
+          "media": "img/2-2.jpg"
         },
         {
           "type": "image",
           "text": "550",
           "time": "2026-12-01T00:40:09.000Z",
-          "media": "img/3-3.jpg"
+          "media": "img/2-3.jpg"
         },
         {
           "type": "image",
           "text": "700",
           "time": "2026-12-01T00:40:10.000Z",
-          "media": "img/3-4.jpg"
+          "media": "img/2-4.jpg"
         },
         {
           "type": "image",
           "text": "550",
           "time": "2026-12-01T00:40:10.000Z",
-          "media": "img/3-5.jpg"
+          "media": "img/2-5.jpg"
         }
       ]
     },
@@ -102,7 +88,7 @@
           "type": "image",
           "text": "Valor da case lacrada de fábrica 1200 (  2 ETBs  30 anos ) saindo 600 cada.     💸🙂‍↕💸",
           "time": "2026-12-01T00:44:22.000Z",
-          "media": "img/4-0.jpg"
+          "media": "img/3-0.jpg"
         }
       ]
     },
@@ -116,7 +102,7 @@
           "type": "image",
           "text": "R$270,00 cada",
           "time": "2026-12-01T18:11:12.000Z",
-          "media": "img/5-0.jpg"
+          "media": "img/4-0.jpg"
         }
       ]
     },
@@ -130,7 +116,7 @@
           "type": "image",
           "text": "Comprei 6, primeiro pacote já saiu kkk",
           "time": "2026-12-01T19:09:29.000Z",
-          "media": "img/6-0.jpg"
+          "media": "img/5-0.jpg"
         }
       ]
     }
