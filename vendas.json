@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T19:04:23.993Z",
+  "updatedAt": "2026-12-01T19:14:23.846Z",
   "hours": 24,
   "group": {
     "name": "Investidores Pokémon Manaus - Cartas de Alto Valor apenas",
@@ -131,6 +131,20 @@
           "text": "R$270,00 cada",
           "time": "2026-12-01T18:11:12.000Z",
           "media": "img/6-0.jpg"
+        }
+      ]
+    },
+    {
+      "seller": {
+        "name": "Alexsandro Nogueira",
+        "phone": "559295000401"
+      },
+      "items": [
+        {
+          "type": "image",
+          "text": "Comprei 6, primeiro pacote já saiu kkk",
+          "time": "2026-12-01T19:09:29.000Z",
+          "media": "img/7-0.jpg"
         }
       ]
     }
