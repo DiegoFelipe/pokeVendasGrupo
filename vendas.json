@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T00:19:08.816Z",
+  "updatedAt": "2026-12-01T00:44:09.024Z",
   "hours": 24,
   "group": {
     "name": "Investidores Pokémon Manaus - Cartas de Alto Valor apenas",
@@ -127,12 +127,50 @@
           "text": "",
           "time": "2026-12-01T00:16:29.000Z",
           "media": "img/7-0.jpg"
+        }
+      ]
+    },
+    {
+      "seller": {
+        "name": "Joao",
+        "phone": "559285041313"
+      },
+      "items": [
+        {
+          "type": "image",
+          "text": "500",
+          "time": "2026-12-01T00:40:08.000Z",
+          "media": "img/8-0.jpg"
         },
         {
-          "type": "text",
-          "text": "12k pracima o br.",
-          "time": "2026-12-01T00:17:39.000Z",
-          "media": null
+          "type": "image",
+          "text": "500",
+          "time": "2026-12-01T00:40:09.000Z",
+          "media": "img/8-1.jpg"
+        },
+        {
+          "type": "image",
+          "text": "700",
+          "time": "2026-12-01T00:40:09.000Z",
+          "media": "img/8-2.jpg"
+        },
+        {
+          "type": "image",
+          "text": "550",
+          "time": "2026-12-01T00:40:09.000Z",
+          "media": "img/8-3.jpg"
+        },
+        {
+          "type": "image",
+          "text": "700",
+          "time": "2026-12-01T00:40:10.000Z",
+          "media": "img/8-4.jpg"
+        },
+        {
+          "type": "image",
+          "text": "550",
+          "time": "2026-12-01T00:40:10.000Z",
+          "media": "img/8-5.jpg"
         }
       ]
     }
