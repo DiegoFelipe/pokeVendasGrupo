@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T01:38:51.401Z",
+  "updatedAt": "2026-12-02T04:11:30.582Z",
   "hours": 24,
   "group": {
     "name": "Investidores Pokémon Manaus - Cartas de Alto Valor apenas",
@@ -45,26 +45,6 @@
           "text": "Set iniciais CLASSIC - R$ 600,00",
           "time": "2026-12-02T00:05:24.000Z",
           "media": "img/2-0.jpg"
-        }
-      ]
-    },
-    {
-      "seller": {
-        "name": "Uniplayss",
-        "phone": "559294944562"
-      },
-      "items": [
-        {
-          "type": "image",
-          "text": "",
-          "time": "2026-12-02T01:36:19.000Z",
-          "media": "img/3-0.jpg"
-        },
-        {
-          "type": "text",
-          "text": "Meta e daqui a 2 meses",
-          "time": "2026-12-02T01:36:26.000Z",
-          "media": null
         }
       ]
     }
