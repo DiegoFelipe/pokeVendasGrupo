@@ -1,55 +1,11 @@
 {
-  "updatedAt": "2026-12-02T00:18:51.281Z",
+  "updatedAt": "2026-12-02T00:43:51.335Z",
   "hours": 24,
   "group": {
     "name": "Investidores Pokémon Manaus - Cartas de Alto Valor apenas",
     "pic": "img/group.jpg"
   },
   "vendas": [
-    {
-      "seller": {
-        "name": "Joao",
-        "phone": "559285041313"
-      },
-      "items": [
-        {
-          "type": "image",
-          "text": "500",
-          "time": "2026-12-01T00:40:08.000Z",
-          "media": "img/0-0.jpg"
-        },
-        {
-          "type": "image",
-          "text": "500",
-          "time": "2026-12-01T00:40:09.000Z",
-          "media": "img/0-1.jpg"
-        },
-        {
-          "type": "image",
-          "text": "700",
-          "time": "2026-12-01T00:40:09.000Z",
-          "media": "img/0-2.jpg"
-        },
-        {
-          "type": "image",
-          "text": "550",
-          "time": "2026-12-01T00:40:09.000Z",
-          "media": "img/0-3.jpg"
-        },
-        {
-          "type": "image",
-          "text": "700",
-          "time": "2026-12-01T00:40:10.000Z",
-          "media": "img/0-4.jpg"
-        },
-        {
-          "type": "image",
-          "text": "550",
-          "time": "2026-12-01T00:40:10.000Z",
-          "media": "img/0-5.jpg"
-        }
-      ]
-    },
     {
       "seller": {
         "name": "Edmilson Lima Tcg",
@@ -60,7 +16,7 @@
           "type": "image",
           "text": "Valor da case lacrada de fábrica 1200 (  2 ETBs  30 anos ) saindo 600 cada.     💸🙂‍↕💸",
           "time": "2026-12-01T00:44:22.000Z",
-          "media": "img/1-0.jpg"
+          "media": "img/0-0.jpg"
         }
       ]
     },
@@ -74,7 +30,7 @@
           "type": "image",
           "text": "R$270,00 cada",
           "time": "2026-12-01T18:11:12.000Z",
-          "media": "img/2-0.jpg"
+          "media": "img/1-0.jpg"
         }
       ]
     },
@@ -88,7 +44,7 @@
           "type": "image",
           "text": "Comprei 6, primeiro pacote já saiu kkk",
           "time": "2026-12-01T19:09:29.000Z",
-          "media": "img/3-0.jpg"
+          "media": "img/2-0.jpg"
         }
       ]
     },
@@ -102,7 +58,7 @@
           "type": "image",
           "text": "Set iniciais CLASSIC - R$ 600,00",
           "time": "2026-12-02T00:05:24.000Z",
-          "media": "img/4-0.jpg"
+          "media": "img/3-0.jpg"
         }
       ]
     }
