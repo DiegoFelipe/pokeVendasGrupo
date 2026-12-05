@@ -1,66 +1,9 @@
 {
-  "updatedAt": "2026-12-02T15:30:29.582Z",
+  "updatedAt": "2026-12-05T02:39:23.734Z",
   "hours": 24,
   "group": {
     "name": "Investidores Pokémon Manaus - Cartas de Alto Valor apenas",
     "pic": "img/group.jpg"
   },
-  "vendas": [
-    {
-      "seller": {
-        "name": "Roberto Turbay",
-        "phone": "559281823036"
-      },
-      "items": [
-        {
-          "type": "image",
-          "text": "R$270,00 cada",
-          "time": "2026-12-01T18:11:12.000Z",
-          "media": "img/0-0.jpg"
-        }
-      ]
-    },
-    {
-      "seller": {
-        "name": "Alexsandro Nogueira",
-        "phone": "559295000401"
-      },
-      "items": [
-        {
-          "type": "image",
-          "text": "Comprei 6, primeiro pacote já saiu kkk",
-          "time": "2026-12-01T19:09:29.000Z",
-          "media": "img/1-0.jpg"
-        }
-      ]
-    },
-    {
-      "seller": {
-        "name": "Jeferson Souza TCG",
-        "phone": "559291020193"
-      },
-      "items": [
-        {
-          "type": "image",
-          "text": "Set iniciais CLASSIC - R$ 600,00",
-          "time": "2026-12-02T00:05:24.000Z",
-          "media": "img/2-0.jpg"
-        }
-      ]
-    },
-    {
-      "seller": {
-        "name": "Josivan Ruas",
-        "phone": "559292334225"
-      },
-      "items": [
-        {
-          "type": "image",
-          "text": "Última proposta kkk\n\nR$500.00 \n\nNO 😭",
-          "time": "2026-12-02T15:26:53.000Z",
-          "media": "img/3-0.jpg"
-        }
-      ]
-    }
-  ]
+  "vendas": []
 }
