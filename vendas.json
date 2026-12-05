@@ -1,9 +1,24 @@
 {
-  "updatedAt": "2026-12-05T02:39:23.734Z",
+  "updatedAt": "2026-12-05T15:31:29.758Z",
   "hours": 24,
   "group": {
     "name": "Investidores Pokémon Manaus - Cartas de Alto Valor apenas",
     "pic": "img/group.jpg"
   },
-  "vendas": []
+  "vendas": [
+    {
+      "seller": {
+        "name": "Ph Fotografia",
+        "phone": "559281250805"
+      },
+      "items": [
+        {
+          "type": "image",
+          "text": "Passando R$100 cada",
+          "time": "2026-12-05T15:27:33.000Z",
+          "media": "img/0-0.jpg"
+        }
+      ]
+    }
+  ]
 }
