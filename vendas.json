@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T20:32:28.169Z",
+  "updatedAt": "2026-12-10T22:15:22.286Z",
   "hours": 24,
   "group": {
     "name": "Investidores Pokémon Manaus - Cartas de Alto Valor apenas",
@@ -157,6 +157,20 @@
           "text": "Pocket Monster foil “D” R$300",
           "time": "2026-12-10T19:46:12.000Z",
           "media": "img/7-0.jpg"
+        }
+      ]
+    },
+    {
+      "seller": {
+        "name": "Bussons Tattoo TCG",
+        "phone": "559299993714"
+      },
+      "items": [
+        {
+          "type": "image",
+          "text": "30$",
+          "time": "2026-12-10T21:54:12.000Z",
+          "media": "img/8-0.jpg"
         }
       ]
     }
