@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T13:42:28.340Z",
+  "updatedAt": "2026-12-10T13:57:28.283Z",
   "hours": 24,
   "group": {
     "name": "Investidores Pokémon Manaus - Cartas de Alto Valor apenas",
@@ -45,6 +45,20 @@
           "text": "Pra vocês 450$ nas duas",
           "time": "2026-12-10T12:30:14.000Z",
           "media": "img/2-0.jpg"
+        }
+      ]
+    },
+    {
+      "seller": {
+        "name": "Rod Elias TCG",
+        "phone": "559293710036"
+      },
+      "items": [
+        {
+          "type": "image",
+          "text": "Umbreon & sylveon CCIC 10 \nValor da dupla: R$ 4K",
+          "time": "2026-12-10T13:53:25.000Z",
+          "media": "img/3-0.jpg"
         }
       ]
     }
