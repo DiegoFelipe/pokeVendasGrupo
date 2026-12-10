@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T17:07:28.442Z",
+  "updatedAt": "2026-12-10T17:12:28.396Z",
   "hours": 24,
   "group": {
     "name": "Investidores Pokémon Manaus - Cartas de Alto Valor apenas",
@@ -137,6 +137,12 @@
           "text": "NM 370 - Reverse Foil",
           "time": "2026-12-10T17:05:41.000Z",
           "media": null
+        },
+        {
+          "type": "image",
+          "text": "400 D",
+          "time": "2026-12-10T17:08:16.000Z",
+          "media": "img/6-3.jpg"
         }
       ]
     }
