@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T02:37:28.164Z",
+  "updatedAt": "2026-12-10T12:32:28.173Z",
   "hours": 24,
   "group": {
     "name": "Investidores Pokémon Manaus - Cartas de Alto Valor apenas",
@@ -17,6 +17,20 @@
           "text": "Valor 2050 às 2 UPC BR valor Negociável.",
           "time": "2026-12-10T02:37:05.000Z",
           "media": "img/0-0.jpg"
+        }
+      ]
+    },
+    {
+      "seller": {
+        "name": "Bussons Tattoo TCG",
+        "phone": "559299993714"
+      },
+      "items": [
+        {
+          "type": "image",
+          "text": "Pra vocês 450$ nas duas",
+          "time": "2026-12-10T12:30:14.000Z",
+          "media": "img/1-0.jpg"
         }
       ]
     }
