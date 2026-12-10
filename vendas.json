@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T18:02:28.781Z",
+  "updatedAt": "2026-12-10T19:47:28.370Z",
   "hours": 24,
   "group": {
     "name": "Investidores Pokémon Manaus - Cartas de Alto Valor apenas",
@@ -157,6 +157,20 @@
           "text": "200 eu faço essa",
           "time": "2026-12-10T17:59:25.000Z",
           "media": "img/7-0.jpg"
+        }
+      ]
+    },
+    {
+      "seller": {
+        "name": "Jean Silva",
+        "phone": "559288523059"
+      },
+      "items": [
+        {
+          "type": "image",
+          "text": "Pocket Monster foil “D” R$300",
+          "time": "2026-12-10T19:46:12.000Z",
+          "media": "img/8-0.jpg"
         }
       ]
     }
