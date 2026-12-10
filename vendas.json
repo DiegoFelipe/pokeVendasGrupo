@@ -1,9 +1,24 @@
 {
-  "updatedAt": "2026-12-10T01:45:37.837Z",
+  "updatedAt": "2026-12-10T02:37:28.164Z",
   "hours": 24,
   "group": {
     "name": "Investidores Pokémon Manaus - Cartas de Alto Valor apenas",
     "pic": "img/group.jpg"
   },
-  "vendas": []
+  "vendas": [
+    {
+      "seller": {
+        "name": "Edmilson Lima Tcg",
+        "phone": "559291207113"
+      },
+      "items": [
+        {
+          "type": "image",
+          "text": "Valor 2050 às 2 UPC BR valor Negociável.",
+          "time": "2026-12-10T02:37:05.000Z",
+          "media": "img/0-0.jpg"
+        }
+      ]
+    }
+  ]
 }
