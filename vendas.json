@@ -1,24 +1,9 @@
 {
-  "updatedAt": "2026-12-06T17:08:11.167Z",
+  "updatedAt": "2026-12-10T01:45:37.837Z",
   "hours": 24,
   "group": {
     "name": "Investidores Pokémon Manaus - Cartas de Alto Valor apenas",
     "pic": "img/group.jpg"
   },
-  "vendas": [
-    {
-      "seller": {
-        "name": "Jeferson Souza TCG",
-        "phone": "559291020193"
-      },
-      "items": [
-        {
-          "type": "image",
-          "text": "Pikachu noite e umbreon UPC 30 anos - 550,00",
-          "time": "2026-12-06T03:22:32.000Z",
-          "media": "img/0-0.jpg"
-        }
-      ]
-    }
-  ]
+  "vendas": []
 }
