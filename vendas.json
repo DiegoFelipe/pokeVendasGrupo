@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T01:21:34.358Z",
+  "updatedAt": "2026-12-11T01:36:34.403Z",
   "hours": 24,
   "group": {
     "name": "Investidores Pokémon Manaus - Cartas de Alto Valor apenas",
@@ -171,6 +171,20 @@
           "text": "Mestwo NM e Charizard M",
           "time": "2026-12-11T01:20:04.000Z",
           "media": "img/8-0.jpg"
+        }
+      ]
+    },
+    {
+      "seller": {
+        "name": "Rod Elias TCG",
+        "phone": "559293710036"
+      },
+      "items": [
+        {
+          "type": "image",
+          "text": "Umbreon EX \nCCIC 10 \nValor: R$ 2.500 no pix \nOu 3K em trocas",
+          "time": "2026-12-11T01:35:45.000Z",
+          "media": "img/9-0.jpg"
         }
       ]
     }
