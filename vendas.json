@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T01:06:48.457Z",
+  "updatedAt": "2026-12-11T01:21:34.358Z",
   "hours": 24,
   "group": {
     "name": "Investidores Pokémon Manaus - Cartas de Alto Valor apenas",
@@ -157,6 +157,20 @@
           "text": "30$",
           "time": "2026-12-10T21:54:12.000Z",
           "media": "img/7-0.jpg"
+        }
+      ]
+    },
+    {
+      "seller": {
+        "name": "Pirata_Raxa_Cuca",
+        "phone": "559294201955"
+      },
+      "items": [
+        {
+          "type": "image",
+          "text": "Mestwo NM e Charizard M",
+          "time": "2026-12-11T01:20:04.000Z",
+          "media": "img/8-0.jpg"
         }
       ]
     }
